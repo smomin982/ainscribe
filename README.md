@@ -120,7 +120,7 @@ Acknowledgements & resources
 
 License
 
-Add a `LICENSE` file if you plan to open source this project. If you want, I can add an MIT license file for you.
+MIT License
 
 Contact / author
 
@@ -134,9 +134,3 @@ Search (1000+ notes)	Baseline	3-5x	Faster
 Bundle Quality	Good	Excellent	Optimized
 
 ---
-
-If you'd like, I can now:
-
-- add an MIT `LICENSE` file
-- create a minimal GitHub Actions workflow for CI (build + lint)
-- attempt to commit and push this README to the configured git remote and report back the result (I will need push access to the remote)
